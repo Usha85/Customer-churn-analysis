@@ -35,3 +35,8 @@ Developed an interactive dashboard to help stakeholders monitor churn and take p
 ## 🚀 Future Improvements
 - Apply machine learning models for churn prediction
 - Integrate real-time data sources
+
+DASHBOARD OVERVIEW
+1. CUSTOMER CHURN DASHBOARD
+<img width="1359" height="738" alt="image" src="https://github.com/user-attachments/assets/1bdd8462-2a36-4035-8fee-feb2a146f34c" />
+
